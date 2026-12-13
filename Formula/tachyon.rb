@@ -1,28 +1,28 @@
 class Tachyon < Formula
   desc "Latency-first LLM inference engine and server"
   homepage "https://github.com/getjump/tachyon"
-  version "0.0.1"
+  version "0.0.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/getjump/tachyon/releases/download/v0.0.1/tachyon-0.0.1-aarch64-apple-darwin.tar.gz"
-      sha256 "661a800734786194af76074fc1013ac78044ed0d2409de75d3ee0a0b63ca0e23"
+      url "https://github.com/getjump/tachyon/releases/download/v0.0.2/tachyon-0.0.2-aarch64-apple-darwin.tar.gz"
+      sha256 "76680118374bce005d7aee6bc9b8b8dd6c6dfb54d33662b51399610d675843af"
     end
     on_intel do
-      url "https://github.com/getjump/tachyon/releases/download/v0.0.1/tachyon-0.0.1-x86_64-apple-darwin.tar.gz"
-      sha256 "3db3d10a386ca45e51e0c0f6d661cee34a6a6e3717c5f96115f68d288fb862cf"
+      url "https://github.com/getjump/tachyon/releases/download/v0.0.2/tachyon-0.0.2-x86_64-apple-darwin.tar.gz"
+      sha256 "16998761bbc80077bff2e68c02051b7b3f5d8da2952628ef55c7d344e5156f19"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getjump/tachyon/releases/download/v0.0.1/tachyon-0.0.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8e8283a838e6cdc621ccb5a0fb3bd33edd9d33724ffd42f822b5c4d32604dcb9"
+      url "https://github.com/getjump/tachyon/releases/download/v0.0.2/tachyon-0.0.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "50425bdf47b6aa95342544ef545d2280bb8f42897142d310944760591bd0381a"
     end
     on_intel do
-      url "https://github.com/getjump/tachyon/releases/download/v0.0.1/tachyon-0.0.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5afef99654f7bb97c843f923e0adbc3606b4f46f74b25a61c4676a3177fb240d"
+      url "https://github.com/getjump/tachyon/releases/download/v0.0.2/tachyon-0.0.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b7504a3570aebf2cde0eff32ec4eeb8f833cd186903d35c736f2cc6a57ba41e4"
     end
   end
 
